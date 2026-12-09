@@ -20,6 +20,12 @@ function trackBookingConversion() {
     });
 }
 
+// Dates unavailable for booking (YYYY-MM-DD, local calendar date)
+const blockedBookingDates = new Set([
+    '2026-12-19',
+    '2026-12-20'
+]);
+
 // State
 let bookingState = {
     date: '',
